@@ -5,7 +5,7 @@ Author: Nayra Themes
 Author URI: https://www.nayrathemes.com/
 Description: A powerful next generation theme for upcoming generations and traditional UI that focuses on the color combinations of solid and gradient colors, along with cool animations and attractive features. It's perfect for any type of business. View the demo of Flavita Pro https://www.nayrathemes.com/demo/pro/?theme=flavita
 Template: gradiant
-Version: 21.4
+Version: 21.5
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires at least: 6.8
@@ -101,7 +101,7 @@ Use it to make something cool, have fun, and share what you've learned with othe
     background: transparent;
     -webkit-background-clip: unset;
     -webkit-text-fill-color: unset;
-	}
+}
 
 .header.header-seven .navbar-area .cart-icon-wrap {
     box-shadow: none;
@@ -263,7 +263,7 @@ Use it to make something cool, have fun, and share what you've learned with othe
 }
 
 .features-home .features-item .modern-icon{
-	 width: 92px;
+  width: 92px;
 }
 
 .features-item .features-title {
@@ -564,11 +564,11 @@ blockquote {
 .sidebar ul.wp-block-social-links li {
     padding-top: 0 !important;
     padding-bottom: 0 !important;
-	line-height: 0;
+    line-height: 0;
 }
 
 .wp-block-image figcaption {
- 	margin-bottom: 0;
+  margin-bottom: 0;
 }
 
 /* gallery cross buttom style */
@@ -631,7 +631,7 @@ button.featherlight-close-icon.featherlight-close {
 .wp-block-jetpack-tiled-gallery.is-style-rectangular .tiled-gallery__item {
     width: 100%!important;
     height: 100%!important;
-	box-shadow: rgb(14 30 37 / 12%) 0px 2px 4px 0px, rgb(14 30 37 / 32%) 0px 2px 16px 0px;
+    box-shadow: rgb(14 30 37 / 12%) 0px 2px 4px 0px, rgb(14 30 37 / 32%) 0px 2px 16px 0px;
 }
 
 .wp-block-jetpack-tiled-gallery .tiled-gallery__item {
@@ -657,36 +657,36 @@ blockquote.wp-block-quote.has-text-color p,blockquote.wp-block-quote.has-text-co
 	color: inherit;
 }
 .wp-block-table figcaption {
-     text-align: center;
+   text-align: center;
 }
 .sidebar .widget .wp-block-group .wp-block-image {
 	margin-bottom: 0;
 }
 ul.wp-block-rss {
- 	list-style: disc;
+  list-style: disc;
 }
 .has-text-color a:hover, .has-text-color a:focus {
 	color: inherit;
 }
 .entry-content ul:last-child {
- margin-bottom: 0;
+   margin-bottom: 0;
 }
 .wp-block-code.has-text-color code {
- 	      color: inherit;
+    color: inherit;
 }
 .sidebar .widget .wp-block-group .is-nowrap p {
- 	padding: 0;
- }
- .sidebar .widget .wp-block-group .wp-block-latest-comments .wp-block-latest-comments__comment .wp-block-latest-comments__comment-date {
+  padding: 0;
+}
+.sidebar .widget .wp-block-group .wp-block-latest-comments .wp-block-latest-comments__comment .wp-block-latest-comments__comment-date {
 	padding-top: 0.5rem;
- 	padding-bottom: 0.5rem;
- 	font-size: 0.875rem;
+  padding-bottom: 0.5rem;
+  font-size: 0.875rem;
 }
 
 /*wp-Block-RSS*/
 ul.wp-block-rss {
-     list-style: none;
-     margin-left: 0;
+   list-style: none;
+   margin-left: 0;
 }
 ul.wp-block-rss li.wp-block-rss__item {
     margin-bottom: 1rem;
@@ -701,7 +701,7 @@ ul.wp-block-rss li.wp-block-rss__item:last-child {
 }
 
 .sidebar .widget .wp-block-group .wp-block-rss .wp-block-rss__item-title > a {
- 	font-weight: 600;
+  font-weight: 600;
 }
 
 .wp-block-quote.is-style-large {
@@ -739,12 +739,12 @@ ul.wp-block-rss li.wp-block-rss__item:last-child {
 
 .wp-block-group .wp-block-embed,
 .wp-block-group .wp-block-image {
-	 padding: 1.563rem 1.000rem 1.563rem;
+  padding: 1.563rem 1.000rem 1.563rem;
 }
 
 .wp-block-archives-dropdown select,
 .wp-block-categories-dropdown select {
-     width: auto;
+   width: auto;
 }
 
 .widget .wp-block-group .wp-block-columns {
@@ -796,9 +796,9 @@ ul.wp-block-page-list a {
     top: 0;
     left: 0;
     width: 100%;
- }
+}
 
- .wc-block-cart .wp-block-woocommerce-cart-order-summary-block .wc-block-cart__totals-title {
+.wc-block-cart .wp-block-woocommerce-cart-order-summary-block .wc-block-cart__totals-title {
     font-size: 24px;
     line-height: 34px;
     text-transform: capitalize;
@@ -821,14 +821,14 @@ ul.wp-block-page-list a {
 }
 
 .wp-block-details summary {
- 	font-weight: 600;
- 	padding: 10px;
+  font-weight: 600;
+  padding: 10px;
 }
 
 a.wc-block-grid__product-link {
     text-decoration: none;
 }
-   
+
 .wp-block-latest-posts__post-author {
     font-size: 1.7rem;
     font-weight: 600;
@@ -849,8 +849,8 @@ a.wc-block-grid__product-link {
 }
 
 .wc-block-mini-cart__icon,
- 	.wc-block-mini-cart__badge {
- 	       color: inherit;
+.wc-block-mini-cart__badge {
+   color: inherit;
 }
 
 .sidebar .widget .wp-block-pullquote cite {
@@ -868,7 +868,7 @@ a.wc-block-grid__product-link {
 .wp-block-details summary {
     font-weight: 600;
 }
-   
+
 .wp-block-group.has-black-border-color {
     border-color: #333 !important;
 } 
@@ -978,9 +978,9 @@ ul.wp-block-page-list a {
 
 .wp-block-post-comments-form .comment-reply-title {
     margin-bottom: 1.4rem;
- }
+}
 
- .wp-block-group .wp-block-details p {
+.wp-block-group .wp-block-details p {
 	margin-top: 1rem;
     padding-top: 1rem;
 }
@@ -1204,8 +1204,8 @@ a.wp-block-button__link:focus {
 }
 
 .wp-block-file .wp-block-file__button {
-   text-decoration: none;
-   border: none;
+ text-decoration: none;
+ border: none;
 }
 
 select:focus,
@@ -1225,12 +1225,12 @@ select:focus,
 }
 
 table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__quantity .wc-block-cart-item__remove-link {
- text-decoration: none !important;
+   text-decoration: none !important;
 }
 
 .footer-sidebar .widget .wp-block-group .wp-block-verse {
- 	    background: #202020;
- 	    color: #cccccc;
+  background: #202020;
+  color: #cccccc;
 }
 
 .widget .wp-block-quote {
@@ -1254,11 +1254,11 @@ table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__quantit
 }
 
 .wp-block-button.is-style-outline a.wp-block-button__link {
- 	border-color: inherit;
+  border-color: inherit;
 }
 
 .wp-block-button.is-style-outline a.wp-block-button__link {
- 	background: transparent
+  background: transparent
 }
 
 .wp-block-group .wp-block-details p {
@@ -1279,9 +1279,9 @@ table.wc-block-cart-items .wc-block-cart-items__row .wc-block-components-product
 }
 
 .sidebar .widget .wp-block-accordion-heading .wp-block-accordion-heading__toggle:focus {
-        border: 0px solid transparent;
-        background-color: transparent;
-        color: #333333;
+            border: 0px solid transparent;
+            background-color: transparent;
+            color: #333333;
 }
 
 .sidebar .widget .wp-block-file .wp-block-file__button {
@@ -1294,7 +1294,7 @@ table.wc-block-cart-items .wc-block-cart-items__row .wc-block-components-product
 
 a.wp-block-latest-posts__post-title:hover,
 a.wp-block-latest-posts__post-title:focus {
- 	        color: inherit;
+  color: inherit;
 }
 
 .wc-block-components-sidebar-layout.wc-block-cart .wc-block-cart__totals-title {
@@ -1312,22 +1312,22 @@ a.wp-block-latest-posts__post-title:focus {
 }
 
 .footer-sidebar .widget .wp-block-accordion-heading .wp-block-accordion-heading__toggle {
-	    border: 0px solid transparent;
- 	    background-color: transparent;
- }
+   border: 0px solid transparent;
+   background-color: transparent;
+}
 
 .wc-block-components-formatted-money-amount {
-	    font-weight: 700;
+   font-weight: 700;
 }
 
 .woocommerce .summary .product_meta>span a {
-   text-decoration: none;
+ text-decoration: none;
 }
 
 .accordion-section .button-secondary:hover,
 .wp-core-ui .accordion-section .button-secondary:focus {
-   border: 1px solid #fff;
-   color: #fff;
+ border: 1px solid #fff;
+ color: #fff;
 }
 
 table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__quantity .wc-block-cart-item__remove-link {
@@ -1341,7 +1341,7 @@ table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__quantit
 }
 
 .wc-block-components-totals-footer-item .wc-block-components-totals-item__label,
- .wc-block-components-totals-footer-item .wc-block-components-totals-item__value {
+.wc-block-components-totals-footer-item .wc-block-components-totals-item__value {
 	font-weight: 600;
 }
 
@@ -1359,4 +1359,7 @@ table.wc-block-cart-items .wc-block-cart-items__row .wc-block-cart-item__quantit
 
 .wc-block-cart .wc-block-cart__submit-container a {
 	text-decoration: none;
+}
+.sidebar .widget .wp-block-latest-comments {
+    padding: 1.8rem;
 }
